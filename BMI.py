@@ -4,7 +4,7 @@ st.title("BMI Calculator")
 
 weight = st.number_input("Enter your Weight in (kgs):", min_value = 0.0, format = "%.2f")
 
-height_unit= st.radio("Select your height unit", ['CentimeterS', 'Meters', 'Feets'])
+height_unit= st.radio("Select your height unit", ['Centimeters', 'Meters', 'Feets'])
 
 height = st.number_input(f"Enter your height ({height_unit.lower()})", min_value = 0.0, format = "%.2f")
 
